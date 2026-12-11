@@ -57,7 +57,7 @@ Uses UCI ML Drug Review dataset ([KUC Hackathon Winter 2018](https://www.kaggle.
 
 ### Installation
 ```bash
-git clone https://github.com/darkxdd/Disease-Prediction-and-Drug-Recommendation-Prototype.git
+git clone https://github.com/ep0chzero/Disease-Prediction-and-Drug-Recommendation-Prototype.git
 cd Disease-Prediction-and-Drug-Recommendation-Prototype
 pip install -r requirements.txt
 streamlit run app.py
@@ -116,4 +116,4 @@ This system is a prototype for educational purposes. Always consult healthcare p
 ## 📧 Contact
 Student Email: [puneeth@duck.com](mailto:puneeth@duck.com)
 
-Project Link: [GitHub Repository](https://github.com/darkxdd/Disease-Prediction-and-Drug-Recommendation-Prototype)
+Project Link: [GitHub Repository](https://github.com/ep0chzero/Disease-Prediction-and-Drug-Recommendation-Prototype)
